@@ -1,4 +1,4 @@
-To request features please send an email with the following format to [GeoChemToolKit@gmail.com](mailto:GeoChemToolKit@gmail.com?subject=[GitHub]%Feature%Request)
+To request features please send an email with the following format to [GeoChemToolKit@gmail.com](mailto:GeoChemToolKit@gmail.com?subject=[GitHub] Feature Request)
 
 Feature request:
 
