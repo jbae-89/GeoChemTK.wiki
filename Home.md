@@ -1,1 +1,1 @@
-Welcome to the FreeP-T wiki!
+Welcome to the GeoTK wiki!
