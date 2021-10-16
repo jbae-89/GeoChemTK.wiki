@@ -7,7 +7,7 @@ Documentation
 
 Contributing
 * [[Feature requests]]
-* [[Coding conventions]]
+* [[Conventions and Standards]]
 
 
 
