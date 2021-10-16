@@ -1,10 +1,14 @@
 To request features please send an email with the following format to [GeoChemToolKit@gmail.com](mailto:GeoChemToolKit@gmail.com?subject=[GitHub]%%Feature%Request)
 
-Feature request:
+**Is your feature request related to a problem? Please describe.**
+A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
 
-Name of feature:
+**Describe the solution you'd like**
+A clear and concise description of what you want to happen.
 
-Brief description of feature:
+**Describe alternatives you've considered**
+A clear and concise description of any alternative solutions or features you've considered.
 
-Brief description of why the feature is necessary:
+**Additional context**
+Add any other context or screenshots about the feature request here.
 
