@@ -3,6 +3,6 @@ To ensure that the project is easy to maintain and update it is important that w
 Basic Rules:
 * Code must past checkstyle.
 * Code should be reused when possible.
-* Code should not break the program or any specific feature.
+* PR's should not break the program or any specific feature.
 
 * While features may be added without accompanying documentation (wiki) it is encouraged to write and submit both concurrently.
