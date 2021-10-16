@@ -1,1 +1,1 @@
-Welcome to the GeoTK wiki!
+Welcome to the GeoChemTK wiki!
