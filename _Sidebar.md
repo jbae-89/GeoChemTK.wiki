@@ -1,10 +1,10 @@
 Documentation
-* Features
-* Using the program
+* [[Features]]
+* [[Using the program]]
 
 Contributing
-* Feature requests
-* code conventions
+* [[Feature requests]]
+* [[Coding conventions]]
 
 
 
