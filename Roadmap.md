@@ -4,9 +4,7 @@ While the program is in initial phases of development there will be periodic pus
 
 When the project is more established we will tentatively release on a periodic basis.
 
-[comment]: <  [1.0](https://link.to./milestone) | date | Features |>
-
 | **#** | **Date** | **Features** |
 | ----- | -------- | ------------ |
-| [1.0] | 1 NOV 21 | Basic GUI, CIPW norms |
+| [1.0](https://github.com/jbae-89/GeoChemTK/milestone/1) | 1 NOV 21 | Basic GUI, CIPW norms |
 | [1.1] |   TBA    | GUI enhancements, graphing |
