@@ -1,5 +1,6 @@
-Documentation
 * [[Goal]]
+
+Documentation
 * [[Roadmap]]
 * [[Features]]
 * [[Using the program]]
