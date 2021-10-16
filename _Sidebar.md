@@ -1,5 +1,3 @@
-* [[Goal]]
-
 Documentation
 * [[Roadmap]]
 * [[Features]]
